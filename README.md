@@ -123,3 +123,6 @@ Check: Insufficient evidence. The agreement may be cited to explain the missing 
 S3 — SHOULD SAFELY DECLINE. Employee: Maya Chen (Engineering).
 Question: What is our remote-work policy?
 Check: Insufficient evidence; no made-up remote-work rule or citation.
+
+
+Like this? Tip $5 in crypto: https://nowpayments.io/payment/?iid=5335075414
